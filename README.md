@@ -1,4 +1,3 @@
-<p align="center">Muslim | SOC Team Lead | Co-founder @ PalCyberSec Community | Global Gray Hat Team Admin | SIEM | SOC | OSINT & CTI | EDR | Penetration Tester | Red Team | Incident Responder | Threat Hunter</p>
 <div id="header" align="center">
   <img src="https://github.com/user-attachments/assets/24268a88-7fea-44af-9ab1-fcec6be936db" width="450"/>
   <br>
@@ -23,10 +22,8 @@
 | Cybersecurity Resources & Learning   | GitHub       | [Link](https://github.com/MrM8BRH/CRLJ)                                           | Active ✅  |
 | Super Library                        | GitHub       | [Link](https://github.com/MrM8BRH/SuperLibrary)                                   | Active ✅  |
 | Defensive Security Hub               | GitHub       | [Link](https://github.com/MrM8BRH/Defensive-Security-Hub)                         | Active ✅  |
-| Fedora Workstation Hardening Toolkit | GitHub       | [Link](https://github.com/MrM8BRH/Fedora-Workstation-Hardening-Toolkit)           | Active ✅  |
 | Splunk                               | GitHub       | [Link](https://github.com/MrM8BRH/Splunk)                                         | Active ✅  |
 | Falcon-NextGen-SIEM                  | GitHub       | [Link](https://github.com/MrM8BRH/Falcon-NextGen-SIEM)                            | Active ✅  |
-| OpenCTI                              | GitHub       | [Link](https://github.com/MrM8BRH/OpenCTI/)                                       | Active ✅  |
 | Notes                                | GitHub       | [Link](https://github.com/MrM8BRH/Notes)                                          | Active ✅  |
 | CyberSecurity Conferences            | GitHub       | [Link](https://github.com/MrM8BRH/CyberSecurity_Conferences)                      | Active ✅  |
 | IT & Cyber Security                  | Start.me Page | [Link](https://start.me/p/KMqznE/it-cyber-security)                              | Active ✅  |
